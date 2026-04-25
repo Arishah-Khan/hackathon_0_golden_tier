@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets - NEVER commit
+.env
+.mcp.json
+credentials.json
+token.json
+*.key
+*.pem
+
+# Obsidian internal
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs (optional - uncomment to track logs in git)
+# Logs/*.md
+
+# LinkedIn session data
+.linkedin_session/
+
+# WhatsApp session data
+.whatsapp_session/
+
+# Social media session cookies
+.facebook_cookies.json
+.instagram_cookies.json
+.twitter_cookies.json
+.linkedin_cookies.json
+.whatsapp_seen.json
+
+# MCP server node_modules
+mcp-servers/*/node_modules/
+
+# Orchestrator log
+orchestrator.log
+
+# Playwright browsers
+.playwright/

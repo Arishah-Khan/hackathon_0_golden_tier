@@ -1,0 +1,12 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "email",
+    "linkedin",
+    "whatsapp",
+    "odoo",
+    "facebook",
+    "instagram",
+    "twitter"
+  ]
+}
